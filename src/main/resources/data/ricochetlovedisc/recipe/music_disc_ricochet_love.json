@@ -1,0 +1,18 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"category": "misc",
+	"pattern": [
+		"ADA",
+		"DXD",
+		"ADA"
+	],
+	"key": {
+		"A": "minecraft:amethyst_shard",
+		"D": "minecraft:diamond",
+		"X": "lexxusdisc:music_disc_artificial_gravity"
+	},
+	"result": {
+		"id": "ricochetlovedisc:music_disc_ricochet_love",
+		"count": 1
+	}
+}

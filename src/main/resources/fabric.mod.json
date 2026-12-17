@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "ricochetlovedisc",
+	"version": "${version}",
+	"name": "RicochetLove Disc",
+	"description": "Adds the -RicochetLove- music disc, crafted from the Artificial Gravity disc, amethyst shards and diamonds.",
+	"authors": ["You"],
+	"license": "All-Rights-Reserved",
+	"icon": "assets/ricochetlovedisc/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.example.ricochetlovedisc.RicochetLoveDiscMod"]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*",
+		"lexxusdisc": "*"
+	}
+}

@@ -1,0 +1,10 @@
+{
+	"music_disc.ricochet_love": {
+		"sounds": [
+			{
+				"name": "ricochetlovedisc:records/ricochet_love",
+				"stream": true
+			}
+		]
+	}
+}
